@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --card-bg: #ffffff;
+  --page-bg: #f5f7fa;
+  --muted: #6b7280;
+}
+
+html, body, #root { height: 100%; }
+body { background: var(--page-bg); font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+
+.card-shadow { box-shadow: 0 2px 6px rgba(16,24,40,0.04); }
+.hot-badge { background: var(--hot, #ff6b6b); color: #fff; font-weight:600; font-size:0.73rem; padding:6px 8px; border-radius:6px; }
+.color-dot { width:18px; height:18px; border-radius:9999px; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,0.06); display:inline-block; }
+.range-track { accent-color: #60A5FA; }
